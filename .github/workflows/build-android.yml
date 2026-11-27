@@ -12,9 +12,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
@@ -33,6 +33,7 @@ jobs:
 
       - name: Get packages and app icon
         run: |
+          sed -i 's/^  ios: true/  ios: false/' pubspec.yaml   # this build makes Android only
           flutter pub get
           dart run flutter_launcher_icons
 
