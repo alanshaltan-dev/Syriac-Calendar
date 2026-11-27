@@ -1,0 +1,54 @@
+name: Build Android test app
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Create the Android project files
+        run: |
+          flutter create --org org.syriacorthodox --project-name syriac_calendar --platforms android .
+          M=android/app/src/main/AndroidManifest.xml
+          grep -q 'android.permission.INTERNET' $M || sed -i 's#<application#<uses-permission android:name="android.permission.INTERNET"/>\n    <application#' $M
+          sed -i 's#android:label="[^"]*"#android:label="Syriac Calendar"#' $M
+
+      - name: Get packages and app icon
+        run: |
+          flutter pub get
+          dart run flutter_launcher_icons
+
+      - name: Check the calendar data
+        run: flutter test
+
+      - name: Build the test app
+        run: flutter build apk --release
+
+      - name: Rename
+        run: cp build/app/outputs/flutter-apk/app-release.apk SyriacCalendar-test.apk
+
+      - name: Publish for download
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: test-${{ github.run_number }}
+          name: Test build ${{ github.run_number }}
+          body: Open this page on your Android phone and tap SyriacCalendar-test.apk to download and install.
+          files: SyriacCalendar-test.apk

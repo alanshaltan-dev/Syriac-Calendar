@@ -1,0 +1,3071 @@
+{
+ "title": "Calendar of the Syriac Orthodox Church of Antioch in the USA",
+ "year": 2027,
+ "theme": "Fishers of Men – The Apostles and Their Mission",
+ "monthSaints": [
+  {
+   "month": 1,
+   "name": "Saint Peter the Apostle",
+   "image": "assets/icons/apostle_01.jpg"
+  },
+  {
+   "month": 2,
+   "name": "Saint Andrew the Apostle",
+   "image": "assets/icons/apostle_02.jpg"
+  },
+  {
+   "month": 3,
+   "name": "Saint James the Apostle, Son of Zebedee",
+   "image": "assets/icons/apostle_03.jpg"
+  },
+  {
+   "month": 4,
+   "name": "Saint John the Apostle",
+   "image": "assets/icons/apostle_04.jpg"
+  },
+  {
+   "month": 5,
+   "name": "Saint Philip the Apostle",
+   "image": "assets/icons/apostle_05.jpg"
+  },
+  {
+   "month": 6,
+   "name": "Saint Bartholomew the Apostle",
+   "image": "assets/icons/apostle_06.jpg"
+  },
+  {
+   "month": 7,
+   "name": "Saint Thomas the Apostle",
+   "image": "assets/icons/apostle_07.jpg"
+  },
+  {
+   "month": 8,
+   "name": "Saint Matthew the Apostle",
+   "image": "assets/icons/apostle_08.jpg"
+  },
+  {
+   "month": 9,
+   "name": "Saint James the Apostle, Son of Alphaeus",
+   "image": "assets/icons/apostle_09.jpg"
+  },
+  {
+   "month": 10,
+   "name": "Saint Thaddeus the Apostle",
+   "image": "assets/icons/apostle_10.jpg"
+  },
+  {
+   "month": 11,
+   "name": "Saint Simon the Canaanite",
+   "image": "assets/icons/apostle_11.jpg"
+  },
+  {
+   "month": 12,
+   "name": "Saint Matthias the Apostle",
+   "image": "assets/icons/apostle_12.jpg"
+  }
+ ],
+ "days": [
+  {
+   "date": "2027-01-01",
+   "readings": [
+    "Acts 20:17-32",
+    "Galatians 5:1-12",
+    "John 15:8-19"
+   ],
+   "events": [
+    "New Year's Day",
+    "Circumcision of Jesus",
+    "St. Basil & St. Gregory"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-01-03",
+   "readings": [
+    "1 John 1:1-10",
+    "Romans 15:1-13",
+    "Matthew 2:19-23"
+   ],
+   "events": [
+    "2nd Sunday after Christmas"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMbEsZbemVMRhYytLs8XSsT"
+  },
+  {
+   "date": "2027-01-06",
+   "readings": [
+    "1 John 5:1-13",
+    "Hebrews 10:15-25",
+    "Matthew 3:1-17"
+   ],
+   "events": [
+    "Epiphany (Denho) – observed January 3rd"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-01-07",
+   "readings": [
+    "Acts 7:44-54",
+    "Romans 8:28-39",
+    "Matthew 14:1-12"
+   ],
+   "events": [
+    "Martyrdom of St. John the Baptist"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-01-08",
+   "readings": [
+    "Acts 7:54 & 8:1-2",
+    "1 Corinthians 16:15-24",
+    "Matthew 23:34-39"
+   ],
+   "events": [
+    "Martyrdom of St. Stephen (+34)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-01-10",
+   "readings": [
+    "1 John 5:13-21",
+    "Titus 2:11-15 & 3:1-7",
+    "Matthew 4:12-22"
+   ],
+   "events": [
+    "1st Sunday after Epiphany"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNGbLhUMIFIvAzG2GYYtGsv"
+  },
+  {
+   "date": "2027-01-11",
+   "readings": [],
+   "events": [
+    "St. Theodosius of Antioch (+412)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-01-13",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-01-15",
+   "readings": [
+    "Acts 18:12-23",
+    "Hebrews 7:1-11",
+    "Matthew 13:1-9"
+   ],
+   "events": [
+    "Feast of the Virgin Mary of the Sowing"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-01-17",
+   "readings": [
+    "1 John 1:1 & 2:1-5",
+    "1 Timothy 3:1-11",
+    "John 1:43-51"
+   ],
+   "events": [
+    "2nd Sunday after Epiphany",
+    "St. Anthony the Great (+356)"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMbKOd2etvrFTsIBOJ7ETur"
+  },
+  {
+   "date": "2027-01-18",
+   "readings": [],
+   "events": [],
+   "civil": [
+    "Martin Luther King, Jr. Day"
+   ],
+   "fast": false
+  },
+  {
+   "date": "2027-01-19",
+   "readings": [],
+   "events": [
+    "St. Shamoun of Qartmin (+433)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-01-20",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-01-22",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-01-24",
+   "readings": [
+    "1 Peter 2:1-10",
+    "2 Corinthians 4:1-6",
+    "John 3:1-12"
+   ],
+   "events": [
+    "3rd Sunday after Epiphany"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMFV1oU0OLuxzoU8cbyNLBB"
+  },
+  {
+   "date": "2027-01-27",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-01-28",
+   "readings": [],
+   "events": [
+    "St. Isaac the Syriac (+700)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-01-29",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-01-31",
+   "readings": [
+    "Acts 20:36, 21:1-14",
+    "1 Corinthians 1:8-17",
+    "Mark 6:1-6"
+   ],
+   "events": [
+    "4th Sunday after Epiphany"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUP8sP0IOZkXVGZkmC24mAu_"
+  },
+  {
+   "date": "2027-02-02",
+   "readings": [
+    "Acts 18:1-11",
+    "2 Timothy 2:15-26",
+    "Luke 2:22-40"
+   ],
+   "events": [
+    "Presentation of Christ in the Temple & St. Simeon the Elder"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-02-03",
+   "readings": [
+    "1 Peter 4:7-19",
+    "Romans 13:1-10",
+    "Matthew 24:36-46"
+   ],
+   "events": [
+    "St. Barsawmo (+458)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-02-05",
+   "readings": [],
+   "events": [
+    "St. John, Bishop of Tello (+538)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-02-07",
+   "readings": [
+    "1 Peter 2:11-25",
+    "1 Corinthians 16:1-12",
+    "Mark 1:12-20"
+   ],
+   "events": [
+    "5th Sunday after Epiphany"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNT0hb6Ko8FKFch2LCXL0uE"
+  },
+  {
+   "date": "2027-02-12",
+   "readings": [],
+   "events": [
+    "St. Mushe Bar Kifo (+903)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-02-13",
+   "readings": [],
+   "events": [
+    "Patriarch Elias III Day (+1932)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-02-14",
+   "readings": [
+    "1 Peter 3:7-15",
+    "2 Corinthians 8:9-17",
+    "Mark 6:1-6"
+   ],
+   "events": [
+    "6th Sunday after Epiphany"
+   ],
+   "civil": [
+    "Valentine's Day"
+   ],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOEfNZ4NieliB7IC660_xqR"
+  },
+  {
+   "date": "2027-02-15",
+   "readings": [],
+   "events": [],
+   "civil": [
+    "Presidents' Day"
+   ],
+   "fast": false
+  },
+  {
+   "date": "2027-02-17",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-02-21",
+   "readings": [
+    "Acts 4:1-14",
+    "Romans 28:39 & 9:1-5",
+    "Luke 12:1-12"
+   ],
+   "events": [
+    "7th Sunday after Epiphany"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOEiXwET8RahS8mOB7CXbfO"
+  },
+  {
+   "date": "2027-02-22",
+   "readings": [
+    "1 Peter 3:7-15",
+    "Hebrews 12:3-11",
+    "Luke 11:5-13"
+   ],
+   "events": [
+    "Fast of Nineveh (Day 1)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-02-23",
+   "readings": [
+    "1 Peter 4:7-19",
+    "Romans 13:1-10",
+    "Matthew 24:36-46"
+   ],
+   "events": [
+    "Fast of Nineveh (Day 2)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-02-24",
+   "readings": [
+    "Acts 18:23-28",
+    "1 Timothy 2:1-10",
+    "Matthew 12:31-41"
+   ],
+   "events": [
+    "Fast of Nineveh (Day 3)",
+    "Holy Eucharist Service"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-02-25",
+   "readings": [
+    "1 John 3:2-16",
+    "2 Timothy 3:10-17",
+    "Luke 8:16-21"
+   ],
+   "events": [
+    "St. Severius of Antioch (+538)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-02-28",
+   "readings": [
+    "James 5:7-20",
+    "Hebrews 13:9-21",
+    "Matthew 25:13-30"
+   ],
+   "events": [
+    "Sunday of Departed Priests"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNp6GlQSemuu4osYmQr6DMI"
+  },
+  {
+   "date": "2027-03-03",
+   "readings": [],
+   "events": [
+    "Mor Babilas (+253)",
+    "Mor Hananio (+793)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-03-07",
+   "readings": [
+    "Acts 20:7-16",
+    "1 Thessalonians 4:13-18",
+    "Luke 12:32-40"
+   ],
+   "events": [
+    "Sunday of All Faithful Departed"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUPvTF1do6c4ZCIxjtwkwez-"
+  },
+  {
+   "date": "2027-03-14",
+   "readings": [
+    "Acts 9:1-18",
+    "Romans 14:1-12",
+    "John 2:1-11"
+   ],
+   "events": [
+    "1st Sunday of Lent – Wedding at Cana"
+   ],
+   "civil": [
+    "Daylight Saving Time starts"
+   ],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMnoVvkIUWCSVRByZnHbjNV"
+  },
+  {
+   "date": "2027-03-15",
+   "readings": [
+    "1 John 4:11-21",
+    "1 Corinthians 13:4-10",
+    "Matthew 18:21-35"
+   ],
+   "events": [
+    "Beginning of Lent",
+    "Reconciliation Service"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-16",
+   "readings": [
+    "Acts 10:25-33",
+    "Galatians 5:13-26",
+    "Luke 4:1-13"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-17",
+   "readings": [
+    "Acts 10:34-43",
+    "1 Corinthians 7:1-16",
+    "Matthew 6:16-24"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-18",
+   "readings": [
+    "Acts 11:2-18",
+    "1 Corinthians 6:12-20",
+    "Matthew 7:1-12"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-19",
+   "readings": [
+    "Acts 11:19-30",
+    "2 Corinthians 6:12-18",
+    "Matthew 5:17-26"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-20",
+   "readings": [
+    "Acts 12:1-12",
+    "Romans 5:12-18",
+    "John 15:17-27"
+   ],
+   "events": [
+    "St. Ephrem",
+    "St. Theodore"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-21",
+   "readings": [
+    "Acts 9:22-35",
+    "Romans 16:16-27",
+    "Luke 5:12-16"
+   ],
+   "events": [
+    "2nd Sunday of Lent – Healing of the Leper"
+   ],
+   "civil": [],
+   "fast": true,
+   "playlist": "PLo6Pc_84EsUOjW8_qJ-lcGTHAExdxBTYs"
+  },
+  {
+   "date": "2027-03-22",
+   "readings": [
+    "Acts 12:1-24",
+    "Romans 1:1-12",
+    "Luke 6:27-36"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-23",
+   "readings": [
+    "Acts 9:10-21",
+    "Romans 1:24-32",
+    "Luke 6:37-49"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-24",
+   "readings": [
+    "Acts 10:44-48",
+    "Romans 2:1-29",
+    "Matthew 18:1-11"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-25",
+   "readings": [
+    "1 John 3:2-12",
+    "Galatians 3:15-22",
+    "Luke 1:26-38"
+   ],
+   "events": [
+    "Annunciation of the Virgin Mary"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-26",
+   "readings": [
+    "Acts 6:1-15",
+    "Romans 1:13-25",
+    "Matthew 16:21-28"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-27",
+   "readings": [
+    "Acts 15:35-41",
+    "Ephesians 5:15-21",
+    "Mark 1:21-28"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-28",
+   "readings": [
+    "Acts 3:1-10",
+    "Ephesians 5:3-17",
+    "Mark 2:1-12"
+   ],
+   "events": [
+    "3rd Sunday of Lent – Healing of the Paralytic"
+   ],
+   "civil": [],
+   "fast": true,
+   "playlist": "PLo6Pc_84EsUN7aAenimoRk17FX62txEyP"
+  },
+  {
+   "date": "2027-03-29",
+   "readings": [
+    "Acts 10:1-8",
+    "Romans 4:13-25",
+    "Mark 2:13-22"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-30",
+   "readings": [
+    "Acts 10:9-24",
+    "Romans 9:22-29",
+    "Mark 10:17-27"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-03-31",
+   "readings": [
+    "Acts 4:1-18",
+    "Romans 15:1-13",
+    "Luke 9:43-50"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-01",
+   "readings": [
+    "Acts 4:32-37",
+    "1 Corinthians 8:1-13",
+    "Luke 13:18-30"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-02",
+   "readings": [
+    "Acts 7:1-10",
+    "Romans 5:1-11",
+    "Matthew 6:5-15"
+   ],
+   "events": [
+    "St. Bartholomew the Apostle (1st Cent.)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-03",
+   "readings": [
+    "Acts 10:1-10",
+    "2 Timothy 1:13-18",
+    "Mark 8:1-10"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-04",
+   "readings": [
+    "Acts 13:1-12",
+    "1 Thessalonians 5:12-28",
+    "Matthew 15:21-31"
+   ],
+   "events": [
+    "4th Sunday of Lent – Healing of the Canaanite Woman"
+   ],
+   "civil": [],
+   "fast": true,
+   "playlist": "PLo6Pc_84EsUN4yciJnxThLXIVIxkbCL4K"
+  },
+  {
+   "date": "2027-04-05",
+   "readings": [
+    "Acts 28:11-22",
+    "Romans 10:5-21",
+    "Matthew 20:1-16"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-06",
+   "readings": [
+    "Acts 9:36-43",
+    "1 Corinthians 9:13-27",
+    "Matthew 17:22-27"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-07",
+   "readings": [
+    "Acts 7:37-43",
+    "2 Corinthians 9:1-14",
+    "John 3:13-21"
+   ],
+   "events": [
+    "Mid-Lent, King Abgar of Edessa, Elevation of the Cross – all observed April 4th"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-08",
+   "readings": [
+    "Acts 14:20-28",
+    "2 Corinthians 11:1-15",
+    "Luke 15:11-32"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-09",
+   "readings": [
+    "Acts 2:37-47",
+    "2 Corinthians 13:1-14",
+    "Luke 16:19-31"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-10",
+   "readings": [
+    "Acts 10:1-8",
+    "Romans 10:1-8",
+    "Mark 8:1-10"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-11",
+   "readings": [
+    "Acts 16:16-34",
+    "1 Timothy 6:1-10",
+    "Luke 10:25-37"
+   ],
+   "events": [
+    "5th Sunday of Lent – The Good Samaritan"
+   ],
+   "civil": [],
+   "fast": true,
+   "playlist": "PLo6Pc_84EsUO_iyjx4z6JBFC7aee_VDRt"
+  },
+  {
+   "date": "2027-04-12",
+   "readings": [
+    "James 1:12-21",
+    "1 Corinthians 16:13-24",
+    "Mark 3:1-12"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-13",
+   "readings": [
+    "Acts 10:1-8",
+    "Romans 2:2-13",
+    "Mark 6:30-46"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-14",
+   "readings": [
+    "Acts 15:22-33",
+    "2 Corinthians 5:11-21",
+    "Matthew 14:24-36"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-15",
+   "readings": [
+    "Acts 15:35-41",
+    "1 Timothy 1:1-20",
+    "Mark 5:21-43"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-16",
+   "readings": [
+    "Acts 16:1-5",
+    "1 Thessalonians 1:1-10",
+    "Matthew 9:18-26"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-17",
+   "readings": [
+    "Acts 10:1-8",
+    "Romans 10:1-8",
+    "Luke 12:1-12"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-18",
+   "readings": [
+    "Acts 23:12-21",
+    "2 Corinthians 10:1-11",
+    "Mark 10:46-52"
+   ],
+   "events": [
+    "6th Sunday of Lent – Healing the Blind Man"
+   ],
+   "civil": [],
+   "fast": true,
+   "playlist": "PLo6Pc_84EsUM03kbX5n1fjiGJcFeUbhqY"
+  },
+  {
+   "date": "2027-04-19",
+   "readings": [
+    "Acts 16:9-15",
+    "Romans 6:1-14",
+    "Luke 9:18-27"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-20",
+   "readings": [
+    "Acts 21:15-26",
+    "Romans 8:12-27",
+    "Matthew 8:23-34"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-21",
+   "readings": [
+    "Acts 21:27-36",
+    "Philippians 3:13-21",
+    "Luke 4:33-41"
+   ],
+   "events": [
+    "Mor Augeen (+363)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-22",
+   "readings": [
+    "Acts 21:37-40 & 22:1-16",
+    "Galatians 2:11-16",
+    "Mark 7:31-37"
+   ],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-23",
+   "readings": [
+    "Acts 21:4-14",
+    "Hebrews 12:12-24",
+    "Luke 4:1-13"
+   ],
+   "events": [
+    "40th Day of Lent",
+    "St. George the Martyr (+303)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-24",
+   "readings": [
+    "Acts 5:1-11",
+    "1 Timothy 6:13-22",
+    "John 11:1-44"
+   ],
+   "events": [
+    "Lazarus Saturday"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-25",
+   "readings": [
+    "Acts 7:30-36",
+    "Romans 10:5-18",
+    "John 12:12-19"
+   ],
+   "events": [
+    "Palm Sunday (Hosanna)",
+    "Naheereh Evening Service",
+    "St. Mark the Evangelist (+68)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-26",
+   "readings": [
+    "Acts 13:13-25",
+    "Hebrews 11:1-7",
+    "Matthew 22:15-22"
+   ],
+   "events": [
+    "Passion Week – Monday"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-27",
+   "readings": [
+    "Acts 14:1-7",
+    "Romans 11:1-12",
+    "John 11:47-57 & 12:1-11"
+   ],
+   "events": [
+    "Passion Week – Tuesday"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-28",
+   "readings": [
+    "Acts 7:2-13",
+    "Galatians 6:7-18",
+    "John 7:37-52 & 8:12-20"
+   ],
+   "events": [
+    "Passion Week – Wednesday"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-29",
+   "readings": [
+    "Acts 1:15-25",
+    "1 Corinthians 11:23-34",
+    "Luke 22:1-30"
+   ],
+   "events": [
+    "Maundy Thursday – Washing of the Feet (Holy Eucharist service)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-04-30",
+   "readings": [
+    "Acts 26:8-21",
+    "1 Corinthians 1:18-25",
+    "John 19:1-42"
+   ],
+   "events": [
+    "Good Friday",
+    "St. James, Son of Zebedee (+44)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-05-01",
+   "readings": [
+    "Acts 2:22-36",
+    "2 Corinthians 1:1-7",
+    "Matthew 27:62-66"
+   ],
+   "events": [
+    "Saturday of the Lights (Holy Eucharist service)",
+    "St. Michael the Hermit"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-02",
+   "readings": [
+    "Acts 13:26-43",
+    "1 Corinthians 15:20-33",
+    "Mark 16:1-8"
+   ],
+   "events": [
+    "Easter – Resurrection of our Lord",
+    "St. Athanasius the Great (+373)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-03",
+   "readings": [
+    "Acts 3:11-26",
+    "Romans 5:1-11",
+    "John 2:18-25"
+   ],
+   "events": [
+    "Easter Monday"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-04",
+   "readings": [
+    "Acts 4:32-37",
+    "Ephesians 6:10-20",
+    "Mark 8:11-21"
+   ],
+   "events": [
+    "Easter Tuesday"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-05",
+   "readings": [
+    "Acts 5:1-11",
+    "Hebrews 5:1-14",
+    "Mark 8:27-32"
+   ],
+   "events": [
+    "Easter Wednesday"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-06",
+   "readings": [
+    "Acts 5:12-16",
+    "Hebrews 3:14-19",
+    "Matthew 16:20-24"
+   ],
+   "events": [
+    "Easter Thursday"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-07",
+   "readings": [
+    "Acts 5:17-32",
+    "Hebrews 11:32-40",
+    "Mark 9:9-15"
+   ],
+   "events": [
+    "Confessors Friday",
+    "St. Hobel & St. Abrohom (4th Cent.)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-08",
+   "readings": [
+    "Acts 5:33-42",
+    "Philippians 2:1-11",
+    "Matthew 22:23-33"
+   ],
+   "events": [
+    "Easter Saturday",
+    "St. John the Evangelist (+100)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-09",
+   "readings": [
+    "1 Peter 1:13-25",
+    "Ephesians 4:17-24",
+    "John 20:19-31"
+   ],
+   "events": [
+    "New Sunday"
+   ],
+   "civil": [
+    "Mother's Day"
+   ],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOXxTXWSgIUgo7IMF9RWfWV"
+  },
+  {
+   "date": "2027-05-10",
+   "readings": [],
+   "events": [
+    "St. Simon the Zealot the Apostle (+107)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-11",
+   "readings": [],
+   "events": [
+    "St. Barnabas the Disciple, Martyr (+61)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-12",
+   "readings": [],
+   "events": [
+    "St. Jacob of Nisibis (+338)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-15",
+   "readings": [
+    "Acts 18:12-23",
+    "2 Corinthians 9:1-8",
+    "Luke 6:1-5"
+   ],
+   "events": [
+    "Feast of the Virgin Mary – Blessing the Crops"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-16",
+   "readings": [
+    "Acts 3:11-21",
+    "Ephesians 4:25-32",
+    "John 21:1-14"
+   ],
+   "events": [
+    "2nd Sunday after Easter",
+    "St. Abdo and his companions, Martyrs (+374)"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNqgOt_d1FWbeJY_VSEC_N8"
+  },
+  {
+   "date": "2027-05-20",
+   "readings": [],
+   "events": [
+    "St. Dodo (+609)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-05-23",
+   "readings": [
+    "Acts 8:3-13",
+    "Hebrews 10:1-14",
+    "John 4:31-38"
+   ],
+   "events": [
+    "3rd Sunday after Easter"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMohNeM83zswuWRvq9vSwim"
+  },
+  {
+   "date": "2027-05-30",
+   "readings": [
+    "Acts 16:16-34",
+    "Ephesians 2:4-18",
+    "John 3:11-21"
+   ],
+   "events": [
+    "4th Sunday after Easter"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOOsE9h7OiyMLI5lz-iCRi4"
+  },
+  {
+   "date": "2027-05-31",
+   "readings": [],
+   "events": [],
+   "civil": [
+    "Memorial Day"
+   ],
+   "fast": false
+  },
+  {
+   "date": "2027-06-01",
+   "readings": [],
+   "events": [
+    "St. Simeon of Olives (+734)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-06-05",
+   "readings": [],
+   "events": [
+    "St. Jacob of Edessa (Urhoy) (+708)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-06-06",
+   "readings": [
+    "Acts 13:26-40",
+    "Colossians 1:21-29",
+    "Luke 9:51-62"
+   ],
+   "events": [
+    "5th Sunday after Easter"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMp9wzwHHNeLrTkbOYwPX9x"
+  },
+  {
+   "date": "2027-06-10",
+   "readings": [
+    "Acts 1:1-14",
+    "Ephesians 4:1-13",
+    "Mark 16:14-20"
+   ],
+   "events": [
+    "Ascension of our Lord – observed June 13"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-06-13",
+   "readings": [
+    "Acts 17:22-34",
+    "Hebrews 4:1-13",
+    "John 17:20-26"
+   ],
+   "events": [
+    "6th Sunday after Easter"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUPdIfHR1QwDy79U3Xhg_9ID"
+  },
+  {
+   "date": "2027-06-15",
+   "readings": [],
+   "events": [
+    "Martyrs of the Syriac Genocide (Seyfo, 1915)",
+    "First church built in the name of St. Mary in Yathreb"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-06-19",
+   "readings": [],
+   "events": [
+    "St. Thaddeus, the Apostle (+70)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-06-20",
+   "readings": [
+    "Acts 19:1-12",
+    "Ephesians 3:13-21",
+    "John 15:1-14"
+   ],
+   "events": [
+    "7th Sunday after Easter – The Feast of Pentecost",
+    "St. James, 1st Bishop of Jerusalem"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNVWKkvz5BHDHWvo2Ziw_1m"
+  },
+  {
+   "date": "2027-06-23",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-06-24",
+   "readings": [],
+   "events": [
+    "Suryoyo Family Gathering (SFG)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-06-25",
+   "readings": [],
+   "events": [
+    "Suryoyo Family Gathering (SFG)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-06-26",
+   "readings": [],
+   "events": [
+    "Suryoyo Family Gathering (SFG)",
+    "Fast of the Holy Apostles (Day 1)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-06-27",
+   "readings": [
+    "Acts 5:12-28",
+    "Romans 6:1-14",
+    "Luke 8:4-15"
+   ],
+   "events": [
+    "8th Sunday after Easter",
+    "Suryoyo Family Gathering (SFG)",
+    "Fast of the Holy Apostles (Day 2)"
+   ],
+   "civil": [],
+   "fast": true,
+   "playlist": "PLo6Pc_84EsUOComrnSOpzjMqlbQrqhylF"
+  },
+  {
+   "date": "2027-06-28",
+   "readings": [],
+   "events": [
+    "Fast of the Holy Apostles (Day 3)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-06-29",
+   "readings": [],
+   "events": [
+    "St. Peter (+64) & St. Paul (+67)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-06-30",
+   "readings": [],
+   "events": [
+    "The Twelve Apostles"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-02",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-03",
+   "readings": [],
+   "events": [
+    "St. Thomas the Apostle (+72)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-07-04",
+   "readings": [
+    "Acts 19:1-12",
+    "1 Corinthians 3:1-11",
+    "Matthew 10:34 & 11:1"
+   ],
+   "events": [
+    "1st of the Middle Sundays"
+   ],
+   "civil": [
+    "Independence Day"
+   ],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMxVhT7YauIPm1ERn1S5l1W"
+  },
+  {
+   "date": "2027-07-07",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-09",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-11",
+   "readings": [
+    "Acts 19:13-22",
+    "1 Corinthians 3:16-23",
+    "Mark 1:14-20"
+   ],
+   "events": [
+    "2nd of the Middle Sundays"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOMNHG9Iox-cGy9JJUYj3Wc"
+  },
+  {
+   "date": "2027-07-13",
+   "readings": [],
+   "events": [
+    "St. Silvanus (Silas) (+50)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-07-14",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-15",
+   "readings": [],
+   "events": [
+    "SYG (Suryoyo Youth Gathering)",
+    "St. Abhai, Bishop of Nicea (+455)",
+    "The Martyrs St. Kiriakos and his mother Juliette"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-07-16",
+   "readings": [],
+   "events": [
+    "SYG (Suryoyo Youth Gathering)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-17",
+   "readings": [],
+   "events": [
+    "SYG (Suryoyo Youth Gathering)",
+    "Marina (Margarete) the martyr of Antioch in Pisidia (3rd Cent.)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-07-18",
+   "readings": [
+    "Acts 19:30-41",
+    "1 Corinthians 4:6-16",
+    "Matthew 14:14-23"
+   ],
+   "events": [
+    "3rd of the Middle Sundays",
+    "SYG (Suryoyo Youth Gathering)"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUO35Cjzict3FT2dA_pNESxC"
+  },
+  {
+   "date": "2027-07-20",
+   "readings": [],
+   "events": [
+    "St. Elijah the Prophet (850 BC)",
+    "St. Had-bshabo (4th Cent.)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-07-21",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-23",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-25",
+   "readings": [
+    "Acts 26:24-32",
+    "1 Corinthians 5:1-11",
+    "Mark 9:30-41"
+   ],
+   "events": [
+    "4th of the Middle Sundays"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMjnmHtLkpT6ik7fM8IMaXk"
+  },
+  {
+   "date": "2027-07-28",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-07-30",
+   "readings": [],
+   "events": [
+    "St. Jacob Baradaeus (+578)",
+    "Bar Hebraeus (+1286)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-01",
+   "readings": [
+    "Acts 27:9-26",
+    "1 Corinthians 6:1-11",
+    "Luke 17:1-10"
+   ],
+   "events": [
+    "5th of the Middle Sundays"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUPfs65UxO102csmES8xM-34"
+  },
+  {
+   "date": "2027-08-02",
+   "readings": [],
+   "events": [
+    "St. Aho-deme, 1st Catholicos of Tikrit (+575)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-08-04",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-06",
+   "readings": [
+    "2 Peter 1:12-21",
+    "2 Corinthians 3:4-14",
+    "Luke 9:27-36"
+   ],
+   "events": [
+    "Transfiguration of the Lord",
+    "St. Gabriel (+667)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-08-08",
+   "readings": [
+    "Acts 27:27-40",
+    "1 Corinthians 2:1-16",
+    "Mark 3:20-30"
+   ],
+   "events": [
+    "6th of the Middle Sundays"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUPNkBt3BRc4ZKqsKU2nBWbC"
+  },
+  {
+   "date": "2027-08-09",
+   "readings": [],
+   "events": [
+    "St. Matthias the Apostle (+80)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-08-10",
+   "readings": [],
+   "events": [
+    "Fast of the Virgin Mary (Day 1)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-11",
+   "readings": [],
+   "events": [
+    "Fast of the Virgin Mary (Day 2)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-12",
+   "readings": [],
+   "events": [
+    "Fast of the Virgin Mary (Day 3)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-13",
+   "readings": [],
+   "events": [
+    "Fast of the Virgin Mary (Day 4)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-14",
+   "readings": [],
+   "events": [
+    "Fast of the Virgin Mary (Day 5)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-15",
+   "readings": [
+    "1 Peter 3:15-22",
+    "Hebrews 9:3-12",
+    "John 2:1-11"
+   ],
+   "events": [
+    "7th of the Middle Sundays",
+    "Assumption of the Virgin Mary"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUO72j9FDORv6An83bFQBWK_"
+  },
+  {
+   "date": "2027-08-18",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-20",
+   "readings": [],
+   "events": [
+    "St. Samuel the Prophet"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-21",
+   "readings": [],
+   "events": [
+    "The Martyrs Bassa of Edessa and her sons (+311)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-08-22",
+   "readings": [
+    "Acts 28:11-22",
+    "2 Corinthians 7:4-12",
+    "Luke 14:7-15"
+   ],
+   "events": [
+    "8th of the Middle Sundays"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMwX2I-FORXt543UuR9lk3Y"
+  },
+  {
+   "date": "2027-08-25",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-27",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-08-29",
+   "readings": [
+    "Acts 19:1-12",
+    "Hebrews 3:1-13",
+    "Matthew 13:24-43"
+   ],
+   "events": [
+    "1st of the Latter Sundays"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUM1BGL_0A2vb9Wq0ZQ85oDz"
+  },
+  {
+   "date": "2027-08-31",
+   "readings": [],
+   "events": [
+    "St. Gabriel of Qartmeen (commemoration of the cutting of his right hand)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-09-01",
+   "readings": [],
+   "events": [
+    "St. Malke (+315)",
+    "Mor Joachim (+1874)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-09-02",
+   "readings": [],
+   "events": [
+    "St. Simon the Stylites (+459)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-09-03",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-09-05",
+   "readings": [
+    "Acts 19:13-22",
+    "Hebrews 13:9-18",
+    "Luke 14:15-24"
+   ],
+   "events": [
+    "2nd of the Latter Sundays",
+    "St. Sharbel of Urhoy (+107)"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUP_Nnr3QrSmzJcZMVzAdX-N"
+  },
+  {
+   "date": "2027-09-06",
+   "readings": [],
+   "events": [],
+   "civil": [
+    "Labor Day"
+   ],
+   "fast": false
+  },
+  {
+   "date": "2027-09-07",
+   "readings": [],
+   "events": [
+    "St. Evodius, 2nd Patriarch of Antioch (+66)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-09-08",
+   "readings": [],
+   "events": [
+    "Nativity of the Virgin Mary"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-09-09",
+   "readings": [],
+   "events": [
+    "St. Julian the Hermit (+377)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-09-10",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-09-12",
+   "readings": [
+    "James 5:7-13",
+    "2 Corinthians 1:15-23",
+    "Mark 12:38-44"
+   ],
+   "events": [
+    "3rd of the Latter Sundays"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNK8SPwizVr2XqbGYlu8ESq"
+  },
+  {
+   "date": "2027-09-14",
+   "readings": [
+    "Acts 2:29-36",
+    "Galatians 3:1-14",
+    "Mark 8:34-38"
+   ],
+   "events": [
+    "The Discovery of the Holy Cross",
+    "St. John Chrysostom (+407)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-09-15",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-09-17",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-09-18",
+   "readings": [],
+   "events": [
+    "St. Matthew the Hermit (4th Cent.)",
+    "St. Jacob Hbishoyo (+421)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-09-19",
+   "readings": [
+    "Acts 13:26-41",
+    "2 Timothy 2:20-26",
+    "Mark 13:30-37"
+   ],
+   "events": [
+    "1st General Sunday"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOIfttFIgL-77JOd9by9yi3"
+  },
+  {
+   "date": "2027-09-22",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-09-24",
+   "readings": [],
+   "events": [
+    "St. Thekla the Martyr (1st Cent.)",
+    "St. Dimit (+408)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-09-26",
+   "readings": [
+    "Acts 13:43-52",
+    "1 Corinthians 5:1-8",
+    "Matthew 16:5-12"
+   ],
+   "events": [
+    "2nd General Sunday"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUM5_Tptpnwpr_6hHCeWOprH"
+  },
+  {
+   "date": "2027-09-29",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-01",
+   "readings": [],
+   "events": [
+    "St. Addai (1st Cent.)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-03",
+   "readings": [
+    "Acts 16:25-34",
+    "1 Corinthians 14:20-28",
+    "Mark 2:23-28"
+   ],
+   "events": [
+    "3rd General Sunday"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOoQ9FEsaO1albvX8BfJWv6"
+  },
+  {
+   "date": "2027-10-06",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-07",
+   "readings": [],
+   "events": [
+    "Sts. Sarkis & Bakhos (4th Cent.)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-10-08",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-09",
+   "readings": [],
+   "events": [
+    "St. James the son of Alphaeus (+62)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-10-10",
+   "readings": [
+    "Acts 21:17-28",
+    "1 Corinthians 4:14-21",
+    "Matthew 12:5-15"
+   ],
+   "events": [
+    "4th General Sunday"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMCwPGTvfRFzVEAj9z0dTtc"
+  },
+  {
+   "date": "2027-10-11",
+   "readings": [],
+   "events": [],
+   "civil": [
+    "Columbus Day"
+   ],
+   "fast": false
+  },
+  {
+   "date": "2027-10-13",
+   "readings": [],
+   "events": [
+    "Mor Theophilus, 7th Patriarch of Antioch (+183)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-15",
+   "readings": [],
+   "events": [
+    "Sts. Shmouni and her Sons (164 BC)",
+    "St. Osyo (+377)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-16",
+   "readings": [],
+   "events": [
+    "St. Matthew the Evangelist (+74)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-10-17",
+   "readings": [
+    "Acts 26:1-17",
+    "1 Timothy 2:1-10",
+    "Luke 16:13-18"
+   ],
+   "events": [
+    "5th General Sunday"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUMgCzK-flc1TB8ps2DSMeUu"
+  },
+  {
+   "date": "2027-10-18",
+   "readings": [],
+   "events": [
+    "St. Luke the Evangelist (+84)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-10-20",
+   "readings": [],
+   "events": [
+    "St. Daniel the Hermit (Iraq)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-22",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-24",
+   "readings": [
+    "Acts 18:1-11",
+    "1 Thessalonians 4:1-12",
+    "Luke 18:18-30"
+   ],
+   "events": [
+    "6th General Sunday"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUPtk7Hzo1CzEV1GzdfkH8d7"
+  },
+  {
+   "date": "2027-10-27",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-29",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-10-31",
+   "readings": [
+    "Acts 8:1-13",
+    "Hebrews 8:1-10",
+    "Matthew 16:13-20"
+   ],
+   "events": [
+    "Sanctification of the Church (Qudosh Ito)",
+    "Ecclesiastic New Year"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUO5-8miNz4fHO8i4QExCrZ3"
+  },
+  {
+   "date": "2027-11-03",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-11-05",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-11-07",
+   "readings": [
+    "Acts 2:22-36",
+    "Galatians 1:11-24",
+    "Luke 9:18-25"
+   ],
+   "events": [
+    "Renewal of the Church (Hudosh Ito)"
+   ],
+   "civil": [
+    "Daylight Saving Time ends"
+   ],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOO7Nndz0bGYXjCHqC9nrGc"
+  },
+  {
+   "date": "2027-11-10",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-11-11",
+   "readings": [],
+   "events": [],
+   "civil": [
+    "Veterans' Day"
+   ],
+   "fast": false
+  },
+  {
+   "date": "2027-11-12",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-11-14",
+   "readings": [
+    "Acts 3:17-26",
+    "Romans 9:6-18",
+    "Luke 1:1-25"
+   ],
+   "events": [
+    "Annunciation of Zechariah the Priest",
+    "St. Philip the Apostle (+80)"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUM6hi0-PM_PgsKUOI-whhXn"
+  },
+  {
+   "date": "2027-11-17",
+   "readings": [],
+   "events": [
+    "Martyrdom of St. Ignatius, 3rd Patriarch of Antioch (+107)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-11-19",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-11-21",
+   "readings": [
+    "1 John 3:2-12",
+    "Galatians 3:15-22",
+    "Luke 1:26-38"
+   ],
+   "events": [
+    "Annunciation of the Virgin Mary"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUOavDoAt_K7YF56bzMSaHQv"
+  },
+  {
+   "date": "2027-11-23",
+   "readings": [],
+   "events": [
+    "St. Clement (Mor Clemis) (+100/1)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-11-24",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-11-25",
+   "readings": [],
+   "events": [],
+   "civil": [
+    "Thanksgiving Day"
+   ],
+   "fast": false
+  },
+  {
+   "date": "2027-11-26",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-11-27",
+   "readings": [],
+   "events": [
+    "St. Jacob Mfasqo (the dismembered) (+421)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-11-28",
+   "readings": [
+    "1 John 3:13-20",
+    "Galatians 3:23-29",
+    "Luke 1:39-56"
+   ],
+   "events": [
+    "Visitation of the Virgin Mary to Elizabeth",
+    "Mor Dionysius Bar Salibi (+1154)"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNkV2pW5l6qQHsNFjGnQ0N9"
+  },
+  {
+   "date": "2027-11-29",
+   "readings": [],
+   "events": [
+    "St. Jacob of Sarug (+521)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-11-30",
+   "readings": [],
+   "events": [
+    "St. Andrew the Apostle (+62)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-12-01",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-03",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-04",
+   "readings": [],
+   "events": [
+    "Sts. Barbara and Juliana (+303)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-12-05",
+   "readings": [
+    "1 Peter 2:11-25",
+    "Galatians 4:19-29",
+    "Luke 1:57-80"
+   ],
+   "events": [
+    "Sunday of the Nativity of John the Baptist"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUPE4piiu8bCgaDGDTW8FeZR"
+  },
+  {
+   "date": "2027-12-06",
+   "readings": [],
+   "events": [
+    "St. Nicholas (Mor Zokhe) (+350)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-12-08",
+   "readings": [],
+   "events": [],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-09",
+   "readings": [],
+   "events": [
+    "St. Aggai of the Seventy Disciples (+81)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-12-10",
+   "readings": [],
+   "events": [
+    "St. Philoxenus of Mabugh (+523)",
+    "Sts. Behnam & Sarah his sister and the Forty Martyrs (4th Cent.)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-12",
+   "readings": [
+    "1 Peter 5:1-14",
+    "Ephesians 2:19-22 & 3:1-9",
+    "Matthew 1:18-25"
+   ],
+   "events": [
+    "Sunday of St. Joseph's Revelation"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNEMIH5cJgxmk17Fi1c-W6n"
+  },
+  {
+   "date": "2027-12-14",
+   "readings": [],
+   "events": [
+    "St. Abraham of Qidun, and his niece Mariam (+365/6)"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-12-15",
+   "readings": [],
+   "events": [
+    "Christmas Fast begins (10 days)"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-16",
+   "readings": [],
+   "events": [
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-17",
+   "readings": [],
+   "events": [
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-18",
+   "readings": [],
+   "events": [
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-19",
+   "readings": [
+    "1 John 3:21-24 & 4:1-10",
+    "Galatians 1:1-12",
+    "Matthew 1:1-17"
+   ],
+   "events": [
+    "Sunday before Christmas",
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true,
+   "playlist": "PLo6Pc_84EsUPsAF2ICv0CoKVcr5sbSr3n"
+  },
+  {
+   "date": "2027-12-20",
+   "readings": [],
+   "events": [
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-21",
+   "readings": [],
+   "events": [
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-22",
+   "readings": [],
+   "events": [
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-23",
+   "readings": [],
+   "events": [
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-24",
+   "readings": [],
+   "events": [
+    "Christmas Fast"
+   ],
+   "civil": [],
+   "fast": true
+  },
+  {
+   "date": "2027-12-25",
+   "readings": [
+    "1 John 4:1-10",
+    "Hebrews 1:1-14",
+    "John 1:1-17"
+   ],
+   "events": [
+    "Christmas – Nativity of the Lord"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-12-26",
+   "readings": [
+    "Acts 21:27-32",
+    "Romans 1:1-12",
+    "Luke 8:16-21"
+   ],
+   "events": [
+    "Glorification of the Virgin Mary",
+    "1st Sunday after Christmas"
+   ],
+   "civil": [],
+   "fast": false,
+   "playlist": "PLo6Pc_84EsUNTEhDDXvWagrJ2_uacq-F0"
+  },
+  {
+   "date": "2027-12-27",
+   "readings": [
+    "Acts 7:11-29",
+    "Hebrews 11:23-31",
+    "Matthew 2:1-23"
+   ],
+   "events": [
+    "Martyrdom of the Children of Bethlehem"
+   ],
+   "civil": [],
+   "fast": false
+  },
+  {
+   "date": "2027-12-31",
+   "readings": [],
+   "events": [],
+   "civil": [
+    "New Year's Eve"
+   ],
+   "fast": false
+  }
+ ],
+ "fasts": [
+  {
+   "name": "Fast of Nineveh",
+   "start": "2027-02-22",
+   "end": "2027-02-24",
+   "note": "Three days"
+  },
+  {
+   "name": "Great Lent",
+   "start": "2027-03-15",
+   "end": "2027-04-30",
+   "note": "Begins Monday March 15 with the Reconciliation Service; ends with Passion Week"
+  },
+  {
+   "name": "Fast of the Holy Apostles",
+   "start": "2027-06-26",
+   "end": "2027-06-28",
+   "note": "Three days"
+  },
+  {
+   "name": "Fast of the Virgin Mary",
+   "start": "2027-08-10",
+   "end": "2027-08-14",
+   "note": "Five days"
+  },
+  {
+   "name": "Christmas Fast",
+   "start": "2027-12-15",
+   "end": "2027-12-24",
+   "note": "Ten days"
+  }
+ ],
+ "sundaySeasons": [
+  {
+   "name": "Christmas & Epiphany",
+   "start": "2027-01-01",
+   "end": "2027-02-21"
+  },
+  {
+   "name": "Sundays of the Departed",
+   "start": "2027-02-22",
+   "end": "2027-03-07"
+  },
+  {
+   "name": "Great Lent",
+   "start": "2027-03-08",
+   "end": "2027-04-25"
+  },
+  {
+   "name": "Easter & Pentecost",
+   "start": "2027-04-26",
+   "end": "2027-06-27"
+  },
+  {
+   "name": "The Middle Sundays",
+   "start": "2027-06-28",
+   "end": "2027-08-22"
+  },
+  {
+   "name": "The Latter Sundays",
+   "start": "2027-08-23",
+   "end": "2027-09-12"
+  },
+  {
+   "name": "The General Sundays",
+   "start": "2027-09-13",
+   "end": "2027-10-24"
+  },
+  {
+   "name": "Sanctification & Renewal of the Church",
+   "start": "2027-10-25",
+   "end": "2027-11-07"
+  },
+  {
+   "name": "Season of the Annunciations",
+   "start": "2027-11-08",
+   "end": "2027-12-19"
+  },
+  {
+   "name": "Christmas",
+   "start": "2027-12-20",
+   "end": "2027-12-31"
+  }
+ ],
+ "emergencyVerses": [
+  {
+   "need": "When in sorrow",
+   "ref": "John 14"
+  },
+  {
+   "need": "When men fail you",
+   "ref": "Psalm 27"
+  },
+  {
+   "need": "When you have sinned",
+   "ref": "Psalm 51"
+  },
+  {
+   "need": "When you worry",
+   "ref": "Matthew 6:19-34"
+  },
+  {
+   "need": "When you are in danger",
+   "ref": "Psalm 91"
+  },
+  {
+   "need": "When God seems far away",
+   "ref": "Psalm 139"
+  },
+  {
+   "need": "When your faith needs stirring",
+   "ref": "Hebrews 11"
+  },
+  {
+   "need": "When you are lonely and fearful",
+   "ref": "Psalm 23"
+  },
+  {
+   "need": "When you grow bitter and critical",
+   "ref": "1 Corinthians 13"
+  },
+  {
+   "need": "When you feel down and out",
+   "ref": "Romans 8:31"
+  },
+  {
+   "need": "When you want peace and rest",
+   "ref": "Matthew 11:25-30"
+  },
+  {
+   "need": "When the world seems bigger than God",
+   "ref": "Psalm 90"
+  },
+  {
+   "need": "When you want Christian assurance",
+   "ref": "Romans 8:1-30"
+  },
+  {
+   "need": "When you leave home for labor or travel",
+   "ref": "Psalm 121"
+  },
+  {
+   "need": "When your prayers grow narrow or selfish",
+   "ref": "Psalm 67"
+  },
+  {
+   "need": "When you want courage for a task",
+   "ref": "Joshua 1"
+  },
+  {
+   "need": "When you think of investments and returns",
+   "ref": "Mark 10"
+  },
+  {
+   "need": "If you are depressed",
+   "ref": "Psalm 27"
+  },
+  {
+   "need": "If your pocketbook is empty",
+   "ref": "Psalm 37"
+  },
+  {
+   "need": "If you are losing confidence in people",
+   "ref": "1 Corinthians 13"
+  },
+  {
+   "need": "When you need wisdom",
+   "ref": "James 1:5"
+  },
+  {
+   "need": "When enemies surround you",
+   "ref": "Psalm 27:3"
+  },
+  {
+   "need": "When you feel forgotten",
+   "ref": "Isaiah 49:15-16"
+  },
+  {
+   "need": "When life feels unfair",
+   "ref": "Psalm 73"
+  },
+  {
+   "need": "When you want to rejoice",
+   "ref": "Philippians 4:4"
+  },
+  {
+   "need": "When you need patience",
+   "ref": "Romans 8:25"
+  },
+  {
+   "need": "When your family is struggling",
+   "ref": "Ephesians 5:22-33"
+  },
+  {
+   "need": "When you face trials",
+   "ref": "James 1:2-4"
+  },
+  {
+   "need": "When you need protection",
+   "ref": "Psalm 46"
+  },
+  {
+   "need": "When you are burdened",
+   "ref": "1 Peter 5:7"
+  },
+  {
+   "need": "When you want to feel God's love",
+   "ref": "Romans 5:8"
+  },
+  {
+   "need": "When you feel guilty",
+   "ref": "Micah 7:18-19"
+  },
+  {
+   "need": "When you want renewal",
+   "ref": "Ezekiel 36:26"
+  },
+  {
+   "need": "When you want to know God's will",
+   "ref": "Proverbs 3:5-6"
+  },
+  {
+   "need": "When you are weary",
+   "ref": "Galatians 6:9"
+  },
+  {
+   "need": "When you are thankful",
+   "ref": "1 Thessalonians 5:16-18"
+  },
+  {
+   "need": "When you need hope",
+   "ref": "Jeremiah 29:11"
+  },
+  {
+   "need": "When you are persecuted",
+   "ref": "Matthew 5:10-12"
+  },
+  {
+   "need": "When your faith is tested",
+   "ref": "1 Peter 1:6-7"
+  },
+  {
+   "need": "When you feel unworthy",
+   "ref": "Luke 15"
+  },
+  {
+   "need": "If people seem unkind",
+   "ref": "John 15"
+  },
+  {
+   "need": "If discouraged about your work",
+   "ref": "Psalm 126"
+  },
+  {
+   "need": "If self-pride/greatness takes hold",
+   "ref": "Psalm 19"
+  },
+  {
+   "need": "If you want to be fruitful",
+   "ref": "John 15"
+  },
+  {
+   "need": "For understanding of Christianity",
+   "ref": "2 Corinthians 5:15-19"
+  },
+  {
+   "need": "For a great invention/opportunity",
+   "ref": "Isaiah 55"
+  },
+  {
+   "need": "For how to get along with fellow men",
+   "ref": "Romans 12"
+  },
+  {
+   "need": "For Paul's secret to happiness",
+   "ref": "Colossians 3:12-17"
+  },
+  {
+   "need": "When you feel weak",
+   "ref": "2 Corinthians 12:9"
+  },
+  {
+   "need": "When you need healing",
+   "ref": "Isaiah 53:5"
+  },
+  {
+   "need": "When your heart is broken",
+   "ref": "Psalm 34:18"
+  },
+  {
+   "need": "When you are anxious",
+   "ref": "Philippians 4:6-7"
+  },
+  {
+   "need": "When you are tempted",
+   "ref": "1 Corinthians 10:13"
+  },
+  {
+   "need": "When you can't sleep",
+   "ref": "Psalm 4:8"
+  },
+  {
+   "need": "For victory",
+   "ref": "Romans 8:37"
+  },
+  {
+   "need": "When you need strength to serve",
+   "ref": "Isaiah 40:31"
+  },
+  {
+   "need": "When you face death or loss",
+   "ref": "John 11:25-26"
+  },
+  {
+   "need": "For dealing with fear",
+   "ref": "Psalm 34:7"
+  },
+  {
+   "need": "For security",
+   "ref": "Psalm 121:3"
+  },
+  {
+   "need": "For assurance",
+   "ref": "Mark 8:35"
+  },
+  {
+   "need": "For reassurance",
+   "ref": "Psalm 145:18"
+  },
+  {
+   "need": "For guidance",
+   "ref": "Psalm 25"
+  },
+  {
+   "need": "For comfort",
+   "ref": "2 Corinthians 1:3-4"
+  },
+  {
+   "need": "For strength",
+   "ref": "Philippians 4:13"
+  },
+  {
+   "need": "For forgiveness",
+   "ref": "Luke 23:34"
+  },
+  {
+   "need": "For joy",
+   "ref": "Nehemiah 8:10"
+  },
+  {
+   "need": "For peace",
+   "ref": "John 14:27"
+  },
+  {
+   "need": "For God's faithfulness",
+   "ref": "Lamentations 3:22-23"
+  },
+  {
+   "need": "When you need forgiveness of sins",
+   "ref": "1 John 1:9"
+  },
+  {
+   "need": "When you want to feel God's presence",
+   "ref": "Matthew 28:20"
+  }
+ ],
+ "emergencyFooter": [
+  "Emergency numbers may be dialed direct. No operator is necessary. All lines to Heaven are open 24 hours a day, seven days a week!",
+  "The Bible is the only book where the Author is always present when you read it."
+ ],
+ "dioceses": [
+  {
+   "name": "Syriac Orthodox Archdiocese for the Eastern United States",
+   "bishop": "His Eminence Mor Dionysius John Kawak",
+   "role": "Archbishop, Patriarchal Vicar",
+   "address": "55 West Midland Ave., Paramus, NJ 07652",
+   "tel": "(201) 801-0660",
+   "fax": "(201) 801-0603",
+   "email": "archbishop@syriacarchdiocese.com",
+   "web": "www.syriacorthodoxchurch.org"
+  },
+  {
+   "name": "Syriac Orthodox Archdiocese for the Western United States",
+   "bishop": "His Eminence Mor Clemis Eugene Kaplan",
+   "role": "Archbishop, Patriarchal Vicar",
+   "address": "417 E. Fairmount Rd., Burbank, CA 91501",
+   "tel": "(818) 845-5089",
+   "fax": "(818) 495-2440",
+   "email": "morclemis@gmail.com",
+   "web": "www.soc-wus.org"
+  }
+ ],
+ "nextYear": {
+  "year": 2028,
+  "dates": [
+   [
+    "January 1",
+    "New Year's Day"
+   ],
+   [
+    "January 9",
+    "Epiphany"
+   ],
+   [
+    "February 7",
+    "Nineveh's Fast"
+   ],
+   [
+    "February 28",
+    "Beginning of the Holy Lent"
+   ],
+   [
+    "April 16",
+    "Easter"
+   ],
+   [
+    "May 29",
+    "Memorial Day"
+   ],
+   [
+    "July 4",
+    "Independence Day"
+   ],
+   [
+    "September 6",
+    "Labor Day"
+   ],
+   [
+    "October 11",
+    "Columbus Day"
+   ],
+   [
+    "November 25",
+    "Thanksgiving"
+   ]
+  ]
+ },
+ "credits": {
+  "design": "Rev. Father Alan Shaltan, Idea & Design",
+  "tel": "(401) 595-8317",
+  "email": "alan_shaltan@yahoo.com",
+  "copyright": "All rights are reserved; written permission is required for any reproduction or use of these icons."
+ }
+}
