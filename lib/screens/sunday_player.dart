@@ -7,6 +7,9 @@ import '../theme.dart';
 import 'playlist_page.dart';
 
 const _params = YoutubePlayerParams(
+  // YouTube refuses embeds whose page claims to be youtube.com (error 152),
+  // which is this package's 5.x default. Identify as the privacy-enhanced host.
+  origin: 'https://www.youtube-nocookie.com',
   showControls: true,
   showFullscreenButton: false, // we use our own full-screen page
   strictRelatedVideos: true,
